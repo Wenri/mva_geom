@@ -9,7 +9,7 @@
 
 ## Teaching Assistants
 
-- [Bingchen Gong](https://s2.hk/) (Postdoc at Ecole Polytechnique)
+- [Bingchen Gong](https://bing.paris/) (Postdoc at Ecole Polytechnique)
 - [Léopold Maillard](https://www.polytechnique.edu/annuaire/maillard-leopold) (PhD student at Ecole Polytechnique)
 
 ## Goals of the course
